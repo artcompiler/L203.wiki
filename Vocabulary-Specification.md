@@ -10,6 +10,20 @@ Takes in a projection type, a latitude, and a longitude, and creates the basic m
 
 [`map "albers" 0 110`]()
 
+### Brewer Color Options
+* albers
+* azimuthal equal area
+* azimuthal equidistant
+* conic conformal
+* conic equal area
+* conic equidistant
+* equirectangular
+* gnomonic
+* mercator
+* transverse mercator
+* orthographic
+* stereographic
+
 #### Errors
 
 1. _Argument projection is not a valid type._
