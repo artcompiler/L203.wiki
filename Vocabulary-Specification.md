@@ -187,3 +187,88 @@ A string specifying a brewer palette and outputs a list of colors to be used by 
 1. _Unrecognized color._
 
 ---
+
+# fill
+
+**fill** list[object] | list[string] object -> object
+
+#### Definition
+
+Takes in a list of colors and sets the colors of the specified map.
+
+#### Examples
+
+[`fill [rgb 255 0 0] map "albers" 0 110`]()
+
+[`fill [rgba 255 0 0 50] map "albers" 0 110`]()
+
+#### Errors
+
+1. _Argument Map invalid._
+2. _Please provide a valid color._
+3. _Please provide a valid color at index %i._
+
+---
+
+# border-color
+
+**border-color** object | string object -> object
+
+#### Definition
+
+Takes in a color and sets the color of the borders of the specified map.
+
+#### Examples
+
+[`border-color rgb 255 0 0 map "albers" 0 110`]()
+
+[`border-color rgba 255 0 0 50 map "albers" 0 110`]()
+
+#### Errors
+
+1. _Argument Map invalid._
+2. _Please provide a valid color._
+
+---
+
+# background
+
+**background** object | string object -> object
+
+#### Definition
+
+Takes in a color and sets the color of the background of the specified map.
+
+#### Examples
+
+[`border-color rgb 255 0 0 map "albers" 0 110`]()
+
+[`border-color rgba 255 0 0 50 map "albers" 0 110`]()
+
+#### Errors
+
+1. _Argument Map invalid._
+2. _Please provide a valid color._
+
+---
+
+# fill-opacity
+
+**fill-opacity** object | string object -> object
+
+#### Definition
+
+Takes in a positive number and sets the opacity of the specified map. This does not override the opacity of colors with a specified alpha, but sets the opacity of all the colors that do not have it.
+
+#### Examples
+
+[`fill-opacity 70 map "albers" 0 110`]()
+
+[`fill-opacity 25 map "albers" 0 110`]()
+
+#### Errors
+
+1. _Argument Map invalid._
+2. _Alpha must be a positive number._
+
+---
