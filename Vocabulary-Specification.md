@@ -97,3 +97,93 @@ Takes in a latitude and longitude for the parallels of the graph specified.
 3. _Argument longitude is not a number._
 
 ---
+
+# rgb
+
+**rgb** number number number -> object
+
+#### Definition
+
+Takes in three positive numbers below 255, and outputs a color to be used by the color specification functions. This does not require a specified map, and is typically passed in as a parameter to the aforementioned functions.
+
+#### Examples
+
+`rgb 255 0 0`
+> `{ "r": 255, "g": 0, "b": 0 }`
+
+#### Errors
+
+1. _Argument must be between 0 and 255._
+
+---
+
+# rgba
+
+**rgba** number number number number -> object
+
+#### Definition
+
+Takes in four positive numbers, the first three below 255, and outputs a color and opacity to be used by the color specification functions. This does not require a specified map, and is typically passed in as a parameter to the aforementioned functions.
+
+#### Examples
+
+`rgba 255 0 0 50`
+> `{ "r": 255, "g": 0, "b": 0, "a": 0.5 }`
+
+#### Errors
+
+1. _Argument must be between 0 and 255._
+2. _Alpha must be a positive number._
+
+---
+
+# brewer
+
+**brewer** string object -> list[string]
+
+#### Definition
+
+A string specifying a brewer palette and outputs a list of colors to be used by the color specification functions. The terminology takes a color or set of colors, such as "yellow green" or "orange red". This does not require a specified map, and is typically passed in as a parameter to the aforementioned functions.
+
+#### Examples
+
+`brewer "green"`
+> `["#edf8e9","#bae4b3","#74c476","#238b45",...]`
+
+### Brewer Color Options
+* yellow green
+* yellow green blue
+* green blue
+* blue green
+* purple blue green
+* purple blue
+* blue purple
+* red purple
+* purple red
+* orange red
+* yellow orange red
+* yellow orange brown
+* purple
+* blue
+* green
+* orange
+* red
+* grey
+* purple orange
+* brown bluegreen
+* purple green
+* pink yellowgreen
+* red blue
+* red grey
+* red yellow blue
+* red yellow green
+* spectral
+* dark
+* pastel
+* accent
+
+#### Errors
+
+1. _Unrecognized color._
+
+---
