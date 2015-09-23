@@ -10,7 +10,7 @@ Takes in a projection type, a latitude, and a longitude, and creates the basic m
 
 [`map "albers" 0 110`]()
 
-### Brewer Color Options
+### Projection Options
 * albers
 * azimuthal equal area
 * azimuthal equidistant
