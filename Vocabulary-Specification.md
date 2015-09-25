@@ -8,7 +8,7 @@ Takes in a projection type, a latitude, and a longitude, and creates the basic m
 
 #### Examples
 
-[`map "albers" 0 110`]()
+[`map "albers" 0 110`](http://www.graffiticode.com/item?id=15549)
 
 ### Projection Options
 * albers
@@ -42,7 +42,7 @@ Takes in a positive number and sets the width of the map specified. This does no
 
 #### Examples
 
-[`width 500 map "albers" 0 110`]()
+[`width 500 map "albers" 0 110`](http://www.graffiticode.com/item?id=15562)
 
 `width "-30" map "albers" 0 110`
 > ERROR _Argument must be a positive number._
@@ -64,7 +64,7 @@ Takes in a positive number and sets the height of the map specified. This does n
 
 #### Examples
 
-[`height 700 map "albers" 0 110`]()
+[`height 700 map "albers" 0 110`](http://www.graffiticode.com/item?id=15563)
 
 #### Errors
 
@@ -83,7 +83,7 @@ Takes in a positive number and sets the scale of the map specified. The smaller 
 
 #### Examples
 
-[`scale 100 map "albers" 0 110`]()
+[`scale 100 map "albers" 0 110`](http://www.graffiticode.com/item?id=15565)
 
 #### Errors
 
@@ -102,7 +102,7 @@ Takes in a latitude and longitude for the parallels of the graph specified.
 
 #### Examples
 
-[`parallels "29.5" "45.5" map "albers" 0 110`]()
+[`parallels "29.5" "60.5" map "albers" 0 110`](http://www.graffiticode.com/item?id=15576)
 
 #### Errors
 
@@ -212,9 +212,9 @@ Takes in a list of colors and sets the colors of the specified map.
 
 #### Examples
 
-[`fill [rgb 255 0 0] map "albers" 0 110`]()
+[`fill [rgb 255 0 0] map "albers" 0 110`](http://www.graffiticode.com/item?id=15566)
 
-[`fill [rgba 255 0 0 50] map "albers" 0 110`]()
+[`fill [rgba 255 0 0 50] map "albers" 0 110`](http://www.graffiticode.com/item?id=15567)
 
 #### Errors
 
@@ -234,9 +234,9 @@ Takes in a color and sets the color of the borders of the specified map.
 
 #### Examples
 
-[`border-color rgb 255 0 0 map "albers" 0 110`]()
+[`border-color rgb 255 0 0 map "albers" 0 110`](http://www.graffiticode.com/item?id=15568)
 
-[`border-color rgba 255 0 0 50 map "albers" 0 110`]()
+[`border-color rgba 255 0 0 50 map "albers" 0 110`](http://www.graffiticode.com/item?id=15569)
 
 #### Errors
 
@@ -255,9 +255,7 @@ Takes in a color and sets the color of the background of the specified map.
 
 #### Examples
 
-[`border-color rgb 255 0 0 map "albers" 0 110`]()
-
-[`border-color rgba 255 0 0 50 map "albers" 0 110`]()
+[`background rgb 255 0 0 map "albers" 0 110`](http://www.graffiticode.com/item?id=15570)
 
 #### Errors
 
@@ -276,9 +274,9 @@ Takes in a positive number and sets the opacity of the specified map. This does 
 
 #### Examples
 
-[`fill-opacity 70 map "albers" 0 110`]()
+[`fill-opacity 70 map "albers" 0 110`](http://www.graffiticode.com/item?id=15571)
 
-[`fill-opacity 25 map "albers" 0 110`]()
+[`fill-opacity 25 map "albers" 0 110`](http://www.graffiticode.com/item?id=15572)
 
 #### Errors
 
