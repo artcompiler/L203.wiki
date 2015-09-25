@@ -216,6 +216,8 @@ Takes in a list of colors and sets the colors of the specified map.
 
 [`fill [rgba 255 0 0 50] map "albers" 0 110`](http://www.graffiticode.com/item?id=15567)
 
+[`fill brewer "orange" map "albers" 0 110`](http://www.graffiticode.com/item?id=15578)
+
 #### Errors
 
 1. _Argument Map invalid._
