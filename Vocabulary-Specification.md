@@ -127,8 +127,6 @@ Sets the specified map to fill in by state and province instead of country. This
 #### Errors
 
 1. _Argument Map invalid._
-2. _Argument latitude is not a number._
-3. _Argument longitude is not a number._
 
 ---
 # rgb
