@@ -112,6 +112,25 @@ Takes in a latitude and longitude for the parallels of the graph specified.
 
 ---
 
+# states
+
+**states** object -> object
+
+#### Definition
+
+Sets the specified map to fill in by state and province instead of country. This gives substantially more detail but takes longer to draw at the world level.
+
+#### Examples
+
+[`states map "albers" 0 110`](http://www.graffiticode.com/item?id=15893)
+
+#### Errors
+
+1. _Argument Map invalid._
+2. _Argument latitude is not a number._
+3. _Argument longitude is not a number._
+
+---
 # rgb
 
 **rgb** number number number -> object
