@@ -8,7 +8,7 @@ Takes in a projection type, a latitude, and a longitude, and creates the basic m
 
 #### Examples
 
-[`map "albers" 0 110`](http://www.graffiticode.com/item?id=15549)
+[`map "albers" 60 0`](http://www.graffiticode.com/item?id=16156)
 
 ### Projection Options
 * albers
@@ -42,9 +42,9 @@ Takes in a positive number and sets the width of the map specified. This does no
 
 #### Examples
 
-[`width 500 map "albers" 0 110`](http://www.graffiticode.com/item?id=15562)
+[`width 500 map "albers" 60 0`](http://www.graffiticode.com/item?id=16157)
 
-`width "-30" map "albers" 0 110`
+`width "-30" map "albers" 60 0`
 > ERROR _Argument must be a positive number._
 
 #### Errors
@@ -64,7 +64,7 @@ Takes in a positive number and sets the height of the map specified. This does n
 
 #### Examples
 
-[`height 700 map "albers" 0 110`](http://www.graffiticode.com/item?id=15563)
+[`height 700 map "albers" 60 0`](http://www.graffiticode.com/item?id=16158)
 
 #### Errors
 
@@ -83,7 +83,7 @@ Takes in a positive number and sets the scale of the map specified. The smaller 
 
 #### Examples
 
-[`scale 100 map "albers" 0 110`](http://www.graffiticode.com/item?id=15565)
+[`scale 100 map "albers" 60 0`](http://www.graffiticode.com/item?id=16159)
 
 #### Errors
 
@@ -102,7 +102,27 @@ Takes in a latitude and longitude for the parallels of the graph specified.
 
 #### Examples
 
-[`parallels "29.5" "60.5" map "albers" 0 110`](http://www.graffiticode.com/item?id=15576)
+[`parallels "29.5" "60.5" map "albers" 60 0`](http://www.graffiticode.com/item?id=16160)
+
+#### Errors
+
+1. _Argument Map invalid._
+2. _Argument latitude is not a number._
+3. _Argument longitude is not a number._
+
+---
+
+# limit
+
+**limit** list[number] list[number] object -> object
+
+#### Definition
+
+Takes in a minimum and maximum latitude and longitude for graph specified and only draws areas that are at least partially in the selected area. This is primarily to reduce the amount being drawn when only a portion of the world map concerns the user.
+
+#### Examples
+
+[`limit ["25", 50] ["-130", "-70"] map "albers" 60 0`](http://www.graffiticode.com/item?id=16163)
 
 #### Errors
 
@@ -122,7 +142,7 @@ Sets the specified map to fill in by state and province instead of country. This
 
 #### Examples
 
-[`states map "albers" 0 110`](http://www.graffiticode.com/item?id=15893)
+[`states map "albers" 60 0`](http://www.graffiticode.com/item?id=16164)
 
 #### Errors
 
@@ -229,11 +249,11 @@ Takes in a list of colors and sets the colors of the specified map.
 
 #### Examples
 
-[`fill [rgb 255 0 0] map "albers" 0 110`](http://www.graffiticode.com/item?id=15566)
+[`fill [rgb 255 0 0] map "albers" 60 0`](http://www.graffiticode.com/item?id=16165)
 
-[`fill [rgba 255 0 0 50] map "albers" 0 110`](http://www.graffiticode.com/item?id=15567)
+[`fill [rgba 255 0 0 50] map "albers" 60 0`](http://www.graffiticode.com/item?id=16166)
 
-[`fill brewer "orange" map "albers" 0 110`](http://www.graffiticode.com/item?id=15578)
+[`fill brewer "orange" map "albers" 60 0`](http://www.graffiticode.com/item?id=16167)
 
 #### Errors
 
@@ -253,9 +273,9 @@ Takes in a color and sets the color of the borders of the specified map.
 
 #### Examples
 
-[`border-color rgb 255 0 0 map "albers" 0 110`](http://www.graffiticode.com/item?id=15568)
+[`border-color rgb 255 0 0 map "albers" 60 0`](http://www.graffiticode.com/item?id=16168)
 
-[`border-color rgba 255 0 0 50 map "albers" 0 110`](http://www.graffiticode.com/item?id=15569)
+[`border-color rgba 255 0 0 50 map "albers" 60 0`](http://www.graffiticode.com/item?id=16169)
 
 #### Errors
 
@@ -274,7 +294,7 @@ Takes in a color and sets the color of the background of the specified map.
 
 #### Examples
 
-[`background rgb 255 0 0 map "albers" 0 110`](http://www.graffiticode.com/item?id=15570)
+[`background rgb 100 100 100 map "albers" 60 0`](http://www.graffiticode.com/item?id=16173)
 
 #### Errors
 
@@ -293,9 +313,9 @@ Takes in a positive number and sets the opacity of the specified map. This does 
 
 #### Examples
 
-[`fill-opacity 70 map "albers" 0 110`](http://www.graffiticode.com/item?id=15571)
+[`fill-opacity 70 map "albers" 60 0`](http://www.graffiticode.com/item?id=16174)
 
-[`fill-opacity 25 map "albers" 0 110`](http://www.graffiticode.com/item?id=15572)
+[`fill-opacity 25 map "albers" 60 0`](http://www.graffiticode.com/item?id=16175)
 
 #### Errors
 
