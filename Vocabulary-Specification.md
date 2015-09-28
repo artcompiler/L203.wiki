@@ -118,7 +118,7 @@ Takes in a latitude and longitude for the parallels of the graph specified.
 
 #### Definition
 
-Takes in a minimum and maximum latitude and longitude for graph specified and only draws areas that are at least partially in the selected area. This is primarily to reduce the amount being drawn when only a portion of the world map concerns the user.
+Takes in a minimum and maximum latitude and longitude for the map specified and only draws areas that are at least partially in the selected area. This is primarily to reduce the amount being drawn when only a portion of the world map concerns the user.
 
 #### Examples
 
@@ -129,6 +129,27 @@ Takes in a minimum and maximum latitude and longitude for graph specified and on
 1. _Argument Map invalid._
 2. _Argument latitude is not a number._
 3. _Argument longitude is not a number._
+
+---
+
+# zoom
+
+**zoom** number number object -> object
+
+#### Definition
+
+Takes in a minimum and maximum zoom distance for the map specified and enables the user to pan the map and zoom within the designated limitations using the mouse.
+
+#### Examples
+
+[`zoom 1 10 map "albers" 60 0`](http://www.graffiticode.com/item?id=16267)
+
+#### Errors
+
+1. _Argument Map invalid._
+2. _Argument max is not a positive number._
+3. _Argument min is not a positive number._
+4. _Argument min is larger than max._
 
 ---
 
@@ -149,6 +170,7 @@ Sets the specified map to fill in by state and province instead of country. This
 1. _Argument Map invalid._
 
 ---
+
 # rgb
 
 **rgb** number number number -> object
