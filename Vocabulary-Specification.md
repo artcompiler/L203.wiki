@@ -132,6 +132,30 @@ Takes in a minimum and maximum latitude and longitude for the map specified and 
 
 ---
 
+# point
+
+**point** number | list[number] number | list[number] object -> object
+
+#### Definition
+
+Takes in a list of latitudes and longitudes for the map specified and marks the points in question.
+
+#### Examples
+
+[`point [28, 40, 10] ["-82", 35, 10] map "albers" 60 0`](http://www.graffiticode.com/item?id=16331)
+
+#### Errors
+
+1. _Argument Map invalid._
+2. _Argument for longitude at index %i invalid._
+3. _Argument array for longitude invalid._
+4. _Argument for latitude at index %i invalid._
+5. _Argument array for latitude invalid._
+6. _Argument array for longitude missing parameters._
+7. _Argument array for latitude missing parameters._
+
+---
+
 # zoom
 
 **zoom** number number object -> object
