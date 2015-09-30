@@ -132,30 +132,6 @@ Takes in a minimum and maximum latitude and longitude for the map specified and 
 
 ---
 
-# point
-
-**point** number | list[number] number | list[number] object -> object
-
-#### Definition
-
-Takes in a list of latitudes and longitudes for the map specified and marks the points in question.
-
-#### Examples
-
-[`point [28, 40, 10] ["-82", 35, 10] map "albers" 60 0`](http://www.graffiticode.com/item?id=16331)
-
-#### Errors
-
-1. _Argument Map invalid._
-2. _Argument for longitude at index %i invalid._
-3. _Argument array for longitude invalid._
-4. _Argument for latitude at index %i invalid._
-5. _Argument array for latitude invalid._
-6. _Argument array for longitude missing parameters._
-7. _Argument array for latitude missing parameters._
-
----
-
 # zoom
 
 **zoom** number number object -> object
@@ -367,5 +343,78 @@ Takes in a positive number and sets the opacity of the specified map. This does 
 
 1. _Argument Map invalid._
 2. _Alpha must be a positive number._
+
+---
+
+# features
+
+**features** list[object] object -> object
+
+#### Definition
+
+Takes in a list of functions that output graph features, such as points or lines on the graph (functions specified below), and appends them to the given map.
+
+#### Errors
+
+1. _Argument Map invalid._
+2. _Index %i contains an invalid feature._
+3. _Argument features must be an array._
+
+---
+
+# point
+
+**point** number number object -> object
+
+#### Definition
+
+Takes in a latitude and a longitude, and generates a point object to be used by the 'features' function.
+
+#### Examples
+
+[`features [point "38" "-77"] map "albers" 60 0`](http://www.graffiticode.com/item?id=16459)
+
+#### Errors
+
+1. _Argument for latitude invalid._
+2. _Argument for longitude invalid._
+
+---
+
+# color
+
+**color** object | string object -> object
+
+#### Definition
+
+Takes in a color and a point and sets the given point's color.
+
+#### Examples
+
+[`features [color rgb 0 255 0 point "38" "-77"] map "albers" 60 0`](http://www.graffiticode.com/item?id=16460)
+
+#### Errors
+
+1. _Argument is not a point or path._
+2. _Please provide a valid color._
+
+---
+
+# size
+
+**size** number object -> object
+
+#### Definition
+
+Takes in a positive number and a point and alters the point's size.
+
+#### Examples
+
+[`features [size 10 point "38" "-77"] map "albers" 60 0`](http://www.graffiticode.com/item?id=16461)
+
+#### Errors
+
+1. _Argument is not a point or path._
+2. _Argument is not a positive number._
 
 ---
