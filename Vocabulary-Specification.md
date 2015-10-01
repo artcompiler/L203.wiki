@@ -437,3 +437,21 @@ Takes in a positive number and a point or path and alters the point's size or pa
 2. _Argument is not a positive number._
 
 ---
+
+# label
+
+**label** string object -> object
+
+#### Definition
+
+Takes in a string and a point and adds a label under the point.
+
+#### Examples
+
+[`features [label "Washington" point "38" "-77"] fill rgb 100 100 100 map "albers" 60 0`](http://www.graffiticode.com/item?id=17008)
+
+#### Errors
+
+1. _Argument is not a point._
+
+---
