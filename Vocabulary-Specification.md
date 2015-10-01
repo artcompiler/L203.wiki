@@ -381,13 +381,32 @@ Takes in a latitude and a longitude, and generates a point object to be used by 
 
 ---
 
+# path
+
+**path** list[object] object -> object
+
+#### Definition
+
+Takes in a list of points, and generates a path object to be used by the 'features' function. This path uses great arcs between the given points and also draws the points themselves.
+
+#### Examples
+
+[`features [path [point 38 "-77", point 55 67]] map "albers" 60 0`](http://www.graffiticode.com/item?id=16997)
+
+#### Errors
+
+1. _Argument is not a valid array._
+2. _Index %i contains an invalid point._
+
+---
+
 # color
 
 **color** object | string object -> object
 
 #### Definition
 
-Takes in a color and a point and sets the given point's color.
+Takes in a color and a point or path and sets the object's color.
 
 #### Examples
 
@@ -406,7 +425,7 @@ Takes in a color and a point and sets the given point's color.
 
 #### Definition
 
-Takes in a positive number and a point and alters the point's size.
+Takes in a positive number and a point or path and alters the point's size or path's thickness.
 
 #### Examples
 
