@@ -112,6 +112,31 @@ Takes in a latitude and longitude for the parallels of the graph specified.
 
 ---
 
+# rotate
+
+**rotate** list[number] object -> object
+
+#### Definition
+
+Takes in a value for yaw, pitch, and roll, and rotates the globe the map projection acts on accordingly. All values are given in degrees. Roll is an optional value, and will default to zero.
+
+#### Examples
+
+[`rotate [180, 0] map "albers" 60 0`](http://www.graffiticode.com/item?id=17108)
+
+[`rotate [0, 90] map "albers" 60 0`](http://www.graffiticode.com/item?id=17111)
+
+[`rotate [0, 0, 180] map "albers" 60 0`](http://www.graffiticode.com/item?id=17113)
+
+#### Errors
+
+1. _Argument Map invalid._
+2. _Argument yaw is not a number._
+3. _Argument pitch is not a number._
+4. _Argument must be an array with at least two values._
+
+---
+
 # limit
 
 **limit** list[number] list[number] object -> object
