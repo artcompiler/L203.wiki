@@ -310,6 +310,28 @@ Takes in a list of colors and sets the colors of the specified map.
 
 ---
 
+# highlight
+
+**highlight** list[number] list[object] | list[string] object -> object
+
+#### Definition
+
+Takes in a list of IDs and a list of colors and changes the colors of the specific locations designated on the map.
+
+#### Examples
+
+[`highlight [840, 124, 484] [rgb 255 0 0, rgb 200 0 0, rgb 150 0 0] map "albers" 60 0`](http://www.graffiticode.com/item?id=17242)
+
+#### Errors
+
+1. _Argument Map invalid._
+2. _Argument colors must be an array._
+3. _Argument ids must be an array._
+4. _Index %i contains an invalid id._
+5. _Please provide a valid color at index %i._
+
+---
+
 # border-color
 
 **border-color** object | string object -> object
