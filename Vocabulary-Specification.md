@@ -318,15 +318,37 @@ Takes in a list of colors and sets the colors of the specified map.
 
 # highlight
 
-**highlight** list[number] list[object] | list[string] object -> object
+**highlight** list[number, object] object -> object
 
 #### Definition
 
-Takes in a list of IDs and a list of colors and changes the colors of the specific locations designated on the map.
+Takes in a list of ID-color pairs and changes the colors of the specific locations designated on the map.
 
 #### Examples
 
-[`highlight [840, 124, 484] [rgb 255 0 0, rgb 200 0 0, rgb 150 0 0] map "albers" "./data/world-50m.json"`](http://www.graffiticode.com/item?id=17343)
+[`highlight [[840, rgb 255 0 0], [124, rgb 200 0 0], [484, rgb 150 0 0]] map "albers" "./data/world-50m.json"`](http://www.graffiticode.com/item?id=17357)
+
+#### Errors
+
+1. _Argument Map invalid._
+2. _Argument colors must be an array._
+3. _Argument ids must be an array._
+4. _Index %i contains an invalid id._
+5. _Please provide a valid color at index %i._
+
+---
+
+# click-highlight
+
+**click-highlight** list[number, object] object -> object
+
+#### Definition
+
+Takes in a list of ID-color pairs and changes the colors of the specific locations designated on the map when clicked. Setting the ID of zero sets the default for all locations when clicked.
+
+#### Examples
+
+[`click-highlight [[0, rgb 0 255 0], [840, rgb 255 0 0], [124, rgb 200 0 0], [484, rgb 150 0 0]] map "albers" "./data/world-50m.json"`](http://www.graffiticode.com/item?id=17358)
 
 #### Errors
 
