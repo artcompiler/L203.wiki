@@ -1,16 +1,17 @@
 # map
 
-**map** string number number -> object
+**map** string string -> object
 
 #### Definition
 
-Takes in a projection type, a latitude, and a longitude, and creates the basic map from them. All functions, unless otherwise stated, take 'map' or another function that acts on 'map' as a parameter. As such, it should typically be at the end of the expression.
+Takes in a projection type and a path for the map data and creates the basic map from them. All functions, unless otherwise stated, take 'map' or another function that acts on 'map' as a parameter. As such, it should typically be at the end of the expression.
 
 #### Examples
 
-[`map "albers" 60 0`](http://www.graffiticode.com/item?id=16156)
+[`map "albers" "./data/world.json"`](http://www.graffiticode.com/item?id=17327)
+[`map "albers" "./data/world-50m.json"`](http://www.graffiticode.com/item?id=17329)
 
-### Projection Options
+#### Projection Options
 * albers
 * azimuthal equal area
 * azimuthal equidistant
@@ -24,11 +25,13 @@ Takes in a projection type, a latitude, and a longitude, and creates the basic m
 * orthographic
 * stereographic
 
+#### Map Options
+*./data/world.json (all states and provinces)
+*./data/world-50m.json (countries only)
+
 #### Errors
 
 1. _Argument projection is not a valid type._
-2. _Argument latitude is not a number._
-3. _Argument longitude is not a number._
 
 ---
 
@@ -42,15 +45,35 @@ Takes in a positive number and sets the width of the map specified. This does no
 
 #### Examples
 
-[`width 500 map "albers" 60 0`](http://www.graffiticode.com/item?id=16157)
+[`width 500 map "albers" "./data/world-50m.json"`](http://www.graffiticode.com/item?id=17330)
 
-`width "-30" map "albers" 60 0`
+`width "-30" map "albers" "./data/world-50m.json"`
 > ERROR _Argument must be a positive number._
 
 #### Errors
 
 1. _Argument Map invalid._
 2. _Argument must be a positive number._
+
+---
+
+# position
+
+**position** number number object -> object
+
+#### Definition
+
+Takes in a latitude and longitude and sets the centering of the map specified.
+
+#### Examples
+
+[`position 0 60 map "albers" "./data/world-50m.json"`](http://www.graffiticode.com/item?id=17333)
+
+#### Errors
+
+1. _Argument Map invalid._
+2. _Argument latitude is not a number._
+3. _Argument longitude is not a number._
 
 ---
 
@@ -64,7 +87,7 @@ Takes in a positive number and sets the height of the map specified. This does n
 
 #### Examples
 
-[`height 700 map "albers" 60 0`](http://www.graffiticode.com/item?id=16158)
+[`height 700 map "albers" "./data/world-50m.json"`](http://www.graffiticode.com/item?id=17331)
 
 #### Errors
 
@@ -83,7 +106,7 @@ Takes in a positive number and sets the scale of the map specified. The smaller 
 
 #### Examples
 
-[`scale 100 map "albers" 60 0`](http://www.graffiticode.com/item?id=16159)
+[`scale 100 map "albers" "./data/world-50m.json"`](http://www.graffiticode.com/item?id=17332)
 
 #### Errors
 
@@ -102,7 +125,7 @@ Takes in a latitude and longitude for the parallels of the graph specified.
 
 #### Examples
 
-[`parallels "29.5" "60.5" map "albers" 60 0`](http://www.graffiticode.com/item?id=16160)
+[`parallels "29.5" "60.5" map "albers" "./data/world-50m.json"`](http://www.graffiticode.com/item?id=17334)
 
 #### Errors
 
@@ -122,11 +145,11 @@ Takes in a value for yaw, pitch, and roll, and rotates the globe the map project
 
 #### Examples
 
-[`rotate [180, 0] map "albers" 60 0`](http://www.graffiticode.com/item?id=17108)
+[`rotate [180, 0] map "albers" "./data/world-50m.json"`](http://www.graffiticode.com/item?id=17335)
 
-[`rotate [0, 90] map "albers" 60 0`](http://www.graffiticode.com/item?id=17111)
+[`rotate [0, 90] map "albers" "./data/world-50m.json"`](http://www.graffiticode.com/item?id=17336)
 
-[`rotate [0, 0, 180] map "albers" 60 0`](http://www.graffiticode.com/item?id=17113)
+[`rotate [0, 0, 180] map "albers" "./data/world-50m.json"`](http://www.graffiticode.com/item?id=17337)
 
 #### Errors
 
@@ -147,7 +170,7 @@ Takes in a minimum and maximum latitude and longitude for the map specified and 
 
 #### Examples
 
-[`limit ["25", 50] ["-130", "-70"] map "albers" 60 0`](http://www.graffiticode.com/item?id=16163)
+[`limit ["25", 50] ["-130", "-70"] map "albers" "./data/world-50m.json"`](http://www.graffiticode.com/item?id=17338)
 
 #### Errors
 
@@ -167,7 +190,7 @@ Takes in a minimum and maximum zoom distance for the map specified and enables t
 
 #### Examples
 
-[`zoom 1 10 map "albers" 60 0`](http://www.graffiticode.com/item?id=16267)
+[`zoom 1 10 map "albers" "./data/world-50m.json"`](http://www.graffiticode.com/item?id=17339)
 
 #### Errors
 
@@ -175,24 +198,6 @@ Takes in a minimum and maximum zoom distance for the map specified and enables t
 2. _Argument max is not a positive number._
 3. _Argument min is not a positive number._
 4. _Argument min is larger than max._
-
----
-
-# states
-
-**states** object -> object
-
-#### Definition
-
-Sets the specified map to fill in by state and province instead of country. This gives substantially more detail but takes longer to draw at the world level.
-
-#### Examples
-
-[`states map "albers" 60 0`](http://www.graffiticode.com/item?id=16164)
-
-#### Errors
-
-1. _Argument Map invalid._
 
 ---
 
@@ -296,11 +301,11 @@ Takes in a list of colors and sets the colors of the specified map.
 
 #### Examples
 
-[`fill [rgb 255 0 0] map "albers" 60 0`](http://www.graffiticode.com/item?id=16165)
+[`fill [rgb 255 0 0] map "albers" "./data/world-50m.json"`](http://www.graffiticode.com/item?id=17340)
 
-[`fill [rgba 255 0 0 50] map "albers" 60 0`](http://www.graffiticode.com/item?id=16166)
+[`fill [rgba 255 0 0 50] map "albers" "./data/world-50m.json"`](http://www.graffiticode.com/item?id=17341)
 
-[`fill brewer "orange" map "albers" 60 0`](http://www.graffiticode.com/item?id=16167)
+[`fill brewer "orange" map "albers" "./data/world-50m.json"`](http://www.graffiticode.com/item?id=17342)
 
 #### Errors
 
@@ -320,7 +325,7 @@ Takes in a list of IDs and a list of colors and changes the colors of the specif
 
 #### Examples
 
-[`highlight [840, 124, 484] [rgb 255 0 0, rgb 200 0 0, rgb 150 0 0] map "albers" 60 0`](http://www.graffiticode.com/item?id=17242)
+[`highlight [840, 124, 484] [rgb 255 0 0, rgb 200 0 0, rgb 150 0 0] map "albers" "./data/world-50m.json"`](http://www.graffiticode.com/item?id=17343)
 
 #### Errors
 
@@ -342,9 +347,9 @@ Takes in a color and sets the color of the borders of the specified map.
 
 #### Examples
 
-[`border-color rgb 255 0 0 map "albers" 60 0`](http://www.graffiticode.com/item?id=16168)
+[`border-color rgb 255 0 0 map "albers" "./data/world-50m.json"`](http://www.graffiticode.com/item?id=17344)
 
-[`border-color rgba 255 0 0 50 map "albers" 60 0`](http://www.graffiticode.com/item?id=16169)
+[`border-color rgba 255 0 0 50 map "albers" "./data/world-50m.json"`](http://www.graffiticode.com/item?id=17345)
 
 #### Errors
 
@@ -363,7 +368,7 @@ Takes in a color and sets the color of the background of the specified map.
 
 #### Examples
 
-[`background rgb 100 100 100 map "albers" 60 0`](http://www.graffiticode.com/item?id=16173)
+[`background rgb 100 100 100 map "albers" "./data/world-50m.json"`](http://www.graffiticode.com/item?id=17346)
 
 #### Errors
 
@@ -382,9 +387,9 @@ Takes in a positive number and sets the opacity of the specified map. This does 
 
 #### Examples
 
-[`fill-opacity 70 map "albers" 60 0`](http://www.graffiticode.com/item?id=16174)
+[`fill-opacity 70 map "albers" "./data/world-50m.json"`](http://www.graffiticode.com/item?id=17347)
 
-[`fill-opacity 25 map "albers" 60 0`](http://www.graffiticode.com/item?id=16175)
+[`fill-opacity 25 map "albers" "./data/world-50m.json"`](http://www.graffiticode.com/item?id=17348)
 
 #### Errors
 
@@ -419,7 +424,7 @@ Takes in a latitude and a longitude, and generates a point object to be used by 
 
 #### Examples
 
-[`features [point "38" "-77"] map "albers" 60 0`](http://www.graffiticode.com/item?id=16459)
+[`features [point "38" "-77"] map "albers" "./data/world-50m.json"`](http://www.graffiticode.com/item?id=17349)
 
 #### Errors
 
@@ -438,7 +443,7 @@ Takes in a list of points, and generates a path object to be used by the 'featur
 
 #### Examples
 
-[`features [path [point 38 "-77", point 55 67]] map "albers" 60 0`](http://www.graffiticode.com/item?id=16997)
+[`features [path [point 38 "-77", point 55 67]] map "albers" "./data/world-50m.json"`](http://www.graffiticode.com/item?id=17350)
 
 #### Errors
 
@@ -457,7 +462,9 @@ Takes in a color and a point or path and sets the object's color.
 
 #### Examples
 
-[`features [color rgb 0 255 0 point "38" "-77"] map "albers" 60 0`](http://www.graffiticode.com/item?id=16460)
+[`features [color rgb 0 255 0 point "38" "-77"] map "albers" "./data/world-50m.json"`](http://www.graffiticode.com/item?id=17351)
+
+[`features [color rgb 0 255 0 path [point 38 "-77", point 55 67]] map "albers" "./data/world-50m.json"`](http://www.graffiticode.com/item?id=17354)
 
 #### Errors
 
@@ -476,7 +483,9 @@ Takes in a positive number and a point or path and alters the point's size or pa
 
 #### Examples
 
-[`features [size 10 point "38" "-77"] map "albers" 60 0`](http://www.graffiticode.com/item?id=16461)
+[`features [size 10 point "38" "-77"] map "albers" "./data/world-50m.json"`](http://www.graffiticode.com/item?id=17352)
+
+[`features [size 5 path [point 38 "-77", point 55 67]] map "albers" "./data/world-50m.json"`](http://www.graffiticode.com/item?id=17355)
 
 #### Errors
 
@@ -495,7 +504,7 @@ Takes in a string and a point and adds a label under the point.
 
 #### Examples
 
-[`features [label "Washington" point "38" "-77"] fill rgb 100 100 100 map "albers" 60 0`](http://www.graffiticode.com/item?id=17008)
+[`features [label "Washington" point "38" "-77"] fill rgb 100 100 100 map "albers" "./data/world-50m.json"`](http://www.graffiticode.com/item?id=17353)
 
 #### Errors
 
