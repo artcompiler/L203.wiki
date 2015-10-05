@@ -202,6 +202,25 @@ Takes in a minimum and maximum zoom distance for the map specified and enables t
 
 ---
 
+# title
+
+**title** string string object -> object
+
+#### Definition
+
+Takes in an arbitrary string and a string designating position ('top left', 'bottom middle', etc) and provides title text for the graph.
+
+#### Examples
+
+[`title "World Map" "top middle" map "albers" "./data/world-50m.json"`](http://www.graffiticode.com/item?id=17360)
+
+#### Errors
+
+1. _Argument Map invalid._
+2. _Argument position is not a valid string._
+
+---
+
 # rgb
 
 **rgb** number number number -> object
