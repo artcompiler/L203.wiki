@@ -9,6 +9,7 @@ Takes in a projection type and a path for the map data and creates the basic map
 #### Examples
 
 [`map "albers" "./data/world.json"`](http://www.graffiticode.com/item?id=17327)
+
 [`map "albers" "./data/world-50m.json"`](http://www.graffiticode.com/item?id=17329)
 
 #### Projection Options
