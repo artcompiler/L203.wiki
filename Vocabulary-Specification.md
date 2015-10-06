@@ -27,8 +27,8 @@ Takes in a projection type and a path for the map data and creates the basic map
 * stereographic
 
 #### Map Options
-*./data/world.json (all states and provinces)
-*./data/world-50m.json (countries only)
+* ./data/world.json (all states and provinces)
+* ./data/world-50m.json (countries only)
 
 #### Errors
 
@@ -55,6 +55,13 @@ Takes in a positive number and sets the width of the map specified. This does no
 
 1. _Argument Map invalid._
 2. _Argument must be a positive number._
+
+#### Tests
+
+[]Test range of widths
+[]width 0
+[]width 5000
+[]width -50
 
 ---
 
