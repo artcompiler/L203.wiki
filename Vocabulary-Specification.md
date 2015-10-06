@@ -531,6 +531,12 @@ Takes in a color and sets the color of the borders of the specified map.
 1. _Argument Map invalid._
 2. _Please provide a valid color._
 
+#### Tests
+
+- [ ] fill with correct rgb color
+- [ ] fill with correct rgba color
+- [ ] fill with incorrect versions of the above
+
 ---
 
 # background
@@ -549,6 +555,12 @@ Takes in a color and sets the color of the background of the specified map.
 
 1. _Argument Map invalid._
 2. _Please provide a valid color._
+
+#### Tests
+
+- [ ] fill with correct rgb color
+- [ ] fill with correct rgba color
+- [ ] fill with incorrect versions of the above
 
 ---
 
@@ -570,6 +582,15 @@ Takes in a positive number and sets the opacity of the specified map. This does 
 
 1. _Argument Map invalid._
 2. _Alpha must be a positive number._
+
+#### Tests
+
+- [ ] fill-opacity 0
+- [ ] fill-opacity -1
+- [ ] fill-opacity '0.5'
+- [ ] fill-opacity 50
+- [ ] fill-opacity 1
+- [ ] fill-opacity 1000
 
 ---
 
@@ -605,6 +626,20 @@ Takes in a latitude and a longitude, and generates a point object to be used by 
 
 1. _Argument for latitude invalid._
 2. _Argument for longitude invalid._
+
+#### Tests
+
+- [ ] Test range of latitudes
+- [ ] point 0 0
+- [ ] point 60 0
+- [ ] point -60 0
+- [ ] point 150 0
+- [ ] point -150 0
+- [ ] Test range of longitudes
+- [ ] point 0 100
+- [ ] point 0 200
+- [ ] point 0 -100
+- [ ] point 0 -200
 
 ---
 
@@ -646,6 +681,12 @@ Takes in a color and a point or path and sets the object's color.
 1. _Argument is not a point or path._
 2. _Please provide a valid color._
 
+#### Tests
+
+- [ ] correct rgb color
+- [ ] correct rgba color
+- [ ] incorrect versions of the above
+
 ---
 
 # size
@@ -666,6 +707,13 @@ Takes in a positive number and a point or path and alters the point's size or pa
 
 1. _Argument is not a point or path._
 2. _Argument is not a positive number._
+
+#### Tests
+
+- [ ] Test range of sizes
+- [ ] scale 0
+- [ ] scale 50
+- [ ] scale -50
 
 ---
 
