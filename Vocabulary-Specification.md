@@ -35,6 +35,11 @@ Takes in a projection type and a path for the map data and creates the basic map
 1. _Argument projection is not a valid type._
 2. _Argument map is not a valid string._
 
+#### Tests
+
+- [ ] Test all projection options
+- [ ] Test all map options
+
 ---
 
 # width
@@ -319,6 +324,20 @@ Takes in three positive numbers below 255, and outputs a color to be used by the
 
 1. _Argument must be between 0 and 255._
 
+#### Tests
+
+- [ ] Test range of colors
+- [ ] rgb 0 0 0
+- [ ] rgb 255 0 0
+- [ ] rgb 0 255 0
+- [ ] rgb 0 0 255
+- [ ] rgb 300 0 0
+- [ ] rgb 0 300 0
+- [ ] rgb 0 0 300
+- [ ] rgb -100 0 0
+- [ ] rgb 0 -100 0
+- [ ] rgb 0 0 -100
+
 ---
 
 # rgba
@@ -338,6 +357,24 @@ Takes in four positive numbers, the first three below 255, and outputs a color a
 
 1. _Argument must be between 0 and 255._
 2. _Alpha must be a positive number._
+
+#### Tests
+
+- [ ] Test range of colors
+- [ ] rgba 0 0 0 0
+- [ ] rgba 0 0 0 "0.5"
+- [ ] rgba 0 0 0 1
+- [ ] rgba 0 0 0 50
+- [ ] rgba 0 0 0 100
+- [ ] rgba 255 0 0 1
+- [ ] rgba 0 255 0 1
+- [ ] rgba 0 0 255 1
+- [ ] rgba 300 0 0 1
+- [ ] rgba 0 300 0 1
+- [ ] rgba 0 0 300 1
+- [ ] rgba -100 0 0 1
+- [ ] rgba 0 -100 0 1
+- [ ] rgba 0 0 -100 1
 
 ---
 
@@ -390,6 +427,10 @@ A string specifying a brewer palette and outputs a list of colors to be used by 
 
 1. _Unrecognized color._
 
+#### Tests
+
+- [ ] Test all color options
+
 ---
 
 # fill
@@ -413,6 +454,17 @@ Takes in a list of colors and sets the colors of the specified map.
 1. _Argument Map invalid._
 2. _Please provide a valid color._
 3. _Please provide a valid color at index %i._
+
+#### Tests
+
+- [ ] fill with correct rgb color
+- [ ] fill with correct rgba color
+- [ ] fill with correct brewer color
+- [ ] fill with correct rgb color array
+- [ ] fill with correct rgba color array
+- [ ] fill with correct mixed color array
+- [ ] fill with incorrect versions of the above
+- [ ] fill with mixed versions of the above
 
 ---
 
