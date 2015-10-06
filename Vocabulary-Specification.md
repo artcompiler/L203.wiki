@@ -33,6 +33,7 @@ Takes in a projection type and a path for the map data and creates the basic map
 #### Errors
 
 1. _Argument projection is not a valid type._
+2. _Argument map is not a valid string._
 
 ---
 
