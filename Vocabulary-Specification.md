@@ -1,9 +1,5 @@
 # map
 
-   - [ ] Undone
-   - [x] Done
-
-
 **map** string string -> object
 
 #### Definition
@@ -62,10 +58,10 @@ Takes in a positive number and sets the width of the map specified. This does no
 
 #### Tests
 
-[]Test range of widths
-[]width 0
-[]width 5000
-[]width -50
+- [ ]Test range of widths
+- [ ]width 0
+- [ ]width 5000
+- [ ]width -50
 
 ---
 
