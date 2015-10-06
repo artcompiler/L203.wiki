@@ -58,10 +58,10 @@ Takes in a positive number and sets the width of the map specified. This does no
 
 #### Tests
 
-- [ ]Test range of widths
-- [ ]width 0
-- [ ]width 5000
-- [ ]width -50
+- [ ] Test range of widths
+- [ ] width 0
+- [ ] width 5000
+- [ ] width -50
 
 ---
 
@@ -83,6 +83,20 @@ Takes in a latitude and longitude and sets the centering of the map specified.
 2. _Argument latitude is not a number._
 3. _Argument longitude is not a number._
 
+#### Tests
+
+- [ ] Test range of latitudes
+- [ ] position 0 0
+- [ ] position 60 0
+- [ ] position -60 0
+- [ ] position 150 0
+- [ ] position -150 0
+- [ ] Test range of longitudes
+- [ ] position 0 100
+- [ ] position 0 200
+- [ ] position 0 -100
+- [ ] position 0 -200
+
 ---
 
 # height
@@ -101,6 +115,13 @@ Takes in a positive number and sets the height of the map specified. This does n
 
 1. _Argument Map invalid._
 2. _Argument must be a positive number._
+
+#### Tests
+
+- [ ] Test range of heights
+- [ ] height 0
+- [ ] height 5000
+- [ ] height -50
 
 ---
 
@@ -121,6 +142,13 @@ Takes in a positive number and sets the scale of the map specified. The smaller 
 1. _Argument Map invalid._
 2. _Argument must be a positive number._
 
+#### Tests
+
+- [ ] Test range of scales
+- [ ] scale 0
+- [ ] scale 5000
+- [ ] scale -50
+
 ---
 
 # parallels
@@ -140,6 +168,20 @@ Takes in a latitude and longitude for the parallels of the graph specified.
 1. _Argument Map invalid._
 2. _Argument latitude is not a number._
 3. _Argument longitude is not a number._
+
+#### Tests
+
+- [ ] Test range of latitudes
+- [ ] position 0 0
+- [ ] position 60 0
+- [ ] position -60 0
+- [ ] position 150 0
+- [ ] position -150 0
+- [ ] Test range of longitudes
+- [ ] position 0 100
+- [ ] position 0 200
+- [ ] position 0 -100
+- [ ] position 0 -200
 
 ---
 
@@ -165,6 +207,25 @@ Takes in a value for yaw, pitch, and roll, and rotates the globe the map project
 2. _Argument yaw is not a number._
 3. _Argument pitch is not a number._
 4. _Argument must be an array with at least two values._
+
+#### Tests
+
+- [ ] Test range of yaw
+- [ ] rotate [0 0]
+- [ ] rotate [60 0]
+- [ ] rotate [-60 0]
+- [ ] rotate [150 0]
+- [ ] rotate [-150 0]
+- [ ] rotate [380 0]
+- [ ] rotate [-380 0]
+- [ ] Test range of pitch
+- [ ] rotate [0 0]
+- [ ] rotate [0 60]
+- [ ] rotate [0 -60]
+- [ ] rotate [0 150]
+- [ ] rotate [0 -150]
+- [ ] rotate [0 380]
+- [ ] rotate [0 -380]
 
 ---
 
@@ -206,6 +267,18 @@ Takes in a minimum and maximum zoom distance for the map specified and enables t
 2. _Argument max is not a positive number._
 3. _Argument min is not a positive number._
 4. _Argument min is larger than max._
+
+#### Test
+
+- [ ] Test range of scales
+- [ ] zoom 0 1
+- [ ] zoom 1 1
+- [ ] zoom 0 0
+- [ ] zoom 10 1
+- [ ] zoom 1 10
+- [ ] zoom 1 100
+- [ ] zoom "0.001" 1
+- [ ] zoom 10 100
 
 ---
 
