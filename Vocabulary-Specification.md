@@ -1,6 +1,6 @@
 # map
 
-   - [x] Undone
+   - [ ] Undone
    - [x] Done
 
 
