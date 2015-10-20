@@ -48,7 +48,7 @@ Takes in a projection type and a path for the map data and creates the basic map
 
 #### Definition
 
-Takes in a positive number and sets the width of the map specified. This does not alter the scale of the graph itself, only the size of the box it's in.
+Takes in a positive number and sets the width of the map specified. This does not alter the scale of the graph itself, only the size of the box it's in. If not specified, this defaults to the window width.
 
 #### Examples
 
@@ -111,7 +111,7 @@ Takes in a latitude and longitude and sets the centering of the map specified.
 
 #### Definition
 
-Takes in a positive number and sets the height of the map specified. This does not alter the scale of the graph itself, only the size of the box it's in.
+Takes in a positive number and sets the height of the map specified. This does not alter the scale of the graph itself, only the size of the box it's in. If not specified, this defaults to the window height.
 
 #### Examples
 
