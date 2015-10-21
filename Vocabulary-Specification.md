@@ -42,6 +42,22 @@ Takes in a projection type and a path for the map data and creates the basic map
 
 ---
 
+# get
+
+**get** string -> object
+
+#### Definition
+
+Takes in a URL and parses it to provide a map for the map function to take in.
+
+#### Examples
+
+#### Errors
+
+1. _Argument is not a valid URL._
+
+---
+
 # width
 
 **width** number object -> object
