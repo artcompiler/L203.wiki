@@ -37,8 +37,9 @@ Takes in a projection type and a path for the map data and creates the basic map
 
 #### Tests
 
-- [ ] Test all projection options
-- [ ] Test all map options
+- [x] Test all projection options
+- [x] Test all map options
+- [x] Test with invalid projection option
 
 ---
 
@@ -82,8 +83,8 @@ Takes in a positive number and sets the width of the map specified. This does no
 
 - [ ] Test range of widths
 - [ ] width 0
-- [ ] width 5000
-- [ ] width -50
+- [x] width 5000
+- [x] width -50
 
 ---
 
@@ -107,17 +108,17 @@ Takes in a latitude and longitude and sets the centering of the map specified.
 
 #### Tests
 
-- [ ] Test range of latitudes
-- [ ] position 0 0
-- [ ] position 60 0
-- [ ] position -60 0
-- [ ] position 150 0
-- [ ] position -150 0
-- [ ] Test range of longitudes
-- [ ] position 0 100
-- [ ] position 0 200
-- [ ] position 0 -100
-- [ ] position 0 -200
+- [x] Test range of latitudes
+- [x] position 0 0
+- [x] position 60 0
+- [x] position -60 0
+- [x] position 150 0
+- [x] position -150 0
+- [x] Test range of longitudes
+- [x] position 0 100
+- [x] position 0 200
+- [x] position 0 -100
+- [x] position 0 -200
 
 ---
 
@@ -142,8 +143,8 @@ Takes in a positive number and sets the height of the map specified. This does n
 
 - [ ] Test range of heights
 - [ ] height 0
-- [ ] height 5000
-- [ ] height -50
+- [x] height 5000
+- [x] height -50
 
 ---
 
@@ -168,8 +169,8 @@ Takes in a positive number and sets the scale of the map specified. The smaller 
 
 - [ ] Test range of scales
 - [ ] scale 0
-- [ ] scale 5000
-- [ ] scale -50
+- [x] scale 5000
+- [x] scale -50
 
 ---
 
@@ -193,17 +194,17 @@ Takes in a latitude and longitude for the parallels of the graph specified.
 
 #### Tests
 
-- [ ] Test range of latitudes
-- [ ] position 0 0
-- [ ] position 60 0
-- [ ] position -60 0
-- [ ] position 150 0
-- [ ] position -150 0
-- [ ] Test range of longitudes
-- [ ] position 0 100
-- [ ] position 0 200
-- [ ] position 0 -100
-- [ ] position 0 -200
+- [x] Test range of latitudes
+- [x] parallels 0 0
+- [x] parallels 60 0
+- [x] parallels -60 0
+- [x] parallels 150 0
+- [x] parallels -150 0
+- [x] Test range of longitudes
+- [x] parallels 0 100
+- [x] parallels 0 200
+- [x] parallels 0 -100
+- [x] parallels 0 -200
 
 ---
 
@@ -232,22 +233,21 @@ Takes in a value for yaw, pitch, and roll, and rotates the globe the map project
 
 #### Tests
 
-- [ ] Test range of yaw
-- [ ] rotate [0 0]
-- [ ] rotate [60 0]
-- [ ] rotate [-60 0]
-- [ ] rotate [150 0]
-- [ ] rotate [-150 0]
-- [ ] rotate [380 0]
-- [ ] rotate [-380 0]
-- [ ] Test range of pitch
-- [ ] rotate [0 0]
-- [ ] rotate [0 60]
-- [ ] rotate [0 -60]
-- [ ] rotate [0 150]
-- [ ] rotate [0 -150]
-- [ ] rotate [0 380]
-- [ ] rotate [0 -380]
+- [x] Test range of yaw
+- [x] rotate [0 0]
+- [x] rotate [60 0]
+- [x] rotate [-60 0]
+- [x] rotate [150 0]
+- [x] rotate [-150 0]
+- [x] rotate [380 0]
+- [x] rotate [-380 0]
+- [x] Test range of pitch
+- [x] rotate [0 60]
+- [x] rotate [0 -60]
+- [x] rotate [0 150]
+- [x] rotate [0 -150]
+- [x] rotate [0 380]
+- [x] rotate [0 -380]
 
 ---
 
@@ -293,14 +293,14 @@ Takes in a minimum and maximum zoom distance for the map specified and enables t
 #### Test
 
 - [ ] Test range of scales
-- [ ] zoom 0 1
-- [ ] zoom 1 1
-- [ ] zoom 0 0
+- [x] zoom 0 1
+- [x] zoom 1 1
+- [x] zoom 0 0
 - [ ] zoom 10 1
-- [ ] zoom 1 10
-- [ ] zoom 1 100
-- [ ] zoom "0.001" 1
-- [ ] zoom 10 100
+- [x] zoom 1 10
+- [x] zoom 1 100
+- [x] zoom "0.001" 1
+- [x] zoom 10 100
 
 ---
 
@@ -320,6 +320,12 @@ Takes in an arbitrary string and a string designating position ('top left', 'bot
 
 1. _Argument Map invalid._
 2. _Argument position is not a valid string._
+
+#### Test
+
+- [ ] Test all positions
+- [x] Test non-string
+- [x] Test empty string
 
 ---
 
