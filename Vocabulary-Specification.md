@@ -81,8 +81,8 @@ Takes in a positive number and sets the width of the map specified. This does no
 
 #### Tests
 
-- [ ] Test range of widths
-- [ ] width 0
+- [x] Test range of widths
+- [x] width 0
 - [x] width 5000
 - [x] width -50
 
@@ -141,8 +141,8 @@ Takes in a positive number and sets the height of the map specified. This does n
 
 #### Tests
 
-- [ ] Test range of heights
-- [ ] height 0
+- [x] Test range of heights
+- [x] height 0
 - [x] height 5000
 - [x] height -50
 
@@ -167,8 +167,8 @@ Takes in a positive number and sets the scale of the map specified. The smaller 
 
 #### Tests
 
-- [ ] Test range of scales
-- [ ] scale 0
+- [x] Test range of scales
+- [x] scale 0
 - [x] scale 5000
 - [x] scale -50
 
@@ -292,11 +292,11 @@ Takes in a minimum and maximum zoom distance for the map specified and enables t
 
 #### Test
 
-- [ ] Test range of scales
+- [x] Test range of scales
 - [x] zoom 0 1
 - [x] zoom 1 1
 - [x] zoom 0 0
-- [ ] zoom 10 1
+- [x] zoom 10 1
 - [x] zoom 1 10
 - [x] zoom 1 100
 - [x] zoom "0.001" 1
