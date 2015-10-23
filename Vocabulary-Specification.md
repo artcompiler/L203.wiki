@@ -348,17 +348,17 @@ Takes in three positive numbers below 255, and outputs a color to be used by the
 
 #### Tests
 
-- [ ] Test range of colors
-- [ ] rgb 0 0 0
-- [ ] rgb 255 0 0
-- [ ] rgb 0 255 0
-- [ ] rgb 0 0 255
-- [ ] rgb 300 0 0
-- [ ] rgb 0 300 0
-- [ ] rgb 0 0 300
-- [ ] rgb -100 0 0
-- [ ] rgb 0 -100 0
-- [ ] rgb 0 0 -100
+- [x] Test range of colors
+- [x] rgb 0 0 0
+- [x] rgb 255 0 0
+- [x] rgb 0 255 0
+- [x] rgb 0 0 255
+- [x] rgb 300 0 0
+- [x] rgb 0 300 0
+- [x] rgb 0 0 300
+- [x] rgb -100 0 0
+- [x] rgb 0 -100 0
+- [x] rgb 0 0 -100
 
 ---
 
@@ -382,21 +382,21 @@ Takes in four positive numbers, the first three below 255, and outputs a color a
 
 #### Tests
 
-- [ ] Test range of colors
-- [ ] rgba 0 0 0 0
-- [ ] rgba 0 0 0 "0.5"
-- [ ] rgba 0 0 0 1
-- [ ] rgba 0 0 0 50
-- [ ] rgba 0 0 0 100
-- [ ] rgba 255 0 0 1
-- [ ] rgba 0 255 0 1
-- [ ] rgba 0 0 255 1
-- [ ] rgba 300 0 0 1
-- [ ] rgba 0 300 0 1
-- [ ] rgba 0 0 300 1
-- [ ] rgba -100 0 0 1
-- [ ] rgba 0 -100 0 1
-- [ ] rgba 0 0 -100 1
+- [x] Test range of colors
+- [x] rgba 0 0 0 0
+- [x] rgba 0 0 0 "0.5"
+- [x] rgba 0 0 0 1
+- [x] rgba 0 0 0 50
+- [x] rgba 0 0 0 100
+- [x] rgba 255 0 0 1
+- [x] rgba 0 255 0 1
+- [x] rgba 0 0 255 1
+- [x] rgba 300 0 0 1
+- [x] rgba 0 300 0 1
+- [x] rgba 0 0 300 1
+- [x] rgba -100 0 0 1
+- [x] rgba 0 -100 0 1
+- [x] rgba 0 0 -100 1
 
 ---
 
@@ -451,7 +451,7 @@ A string specifying a brewer palette and outputs a list of colors to be used by 
 
 #### Tests
 
-- [ ] Test all color options
+- [x] Test all color options
 
 ---
 
@@ -479,14 +479,14 @@ Takes in a list of colors and sets the colors of the specified map.
 
 #### Tests
 
-- [ ] fill with correct rgb color
-- [ ] fill with correct rgba color
-- [ ] fill with correct brewer color
-- [ ] fill with correct rgb color array
-- [ ] fill with correct rgba color array
-- [ ] fill with correct mixed color array
-- [ ] fill with incorrect versions of the above
-- [ ] fill with mixed versions of the above
+- [x] fill with correct rgb color
+- [x] fill with correct rgba color
+- [x] fill with correct brewer color
+- [x] fill with correct rgb color array
+- [x] fill with correct rgba color array
+- [x] fill with correct mixed color array
+- [x] fill with incorrect versions of the above
+- [x] fill with mixed versions of the above
 
 ---
 
@@ -510,6 +510,13 @@ Takes in a list of ID-color pairs and changes the colors of the specific locatio
 4. _Index %i contains an invalid id._
 5. _Please provide a valid color at index %i._
 
+#### Tests
+
+- [x] perform the same tests as fill on color
+- [x] test non-numeric ids
+- [x] test valid id
+- [x] test multiple valid ids
+
 ---
 
 # click-highlight
@@ -531,6 +538,11 @@ Takes in a list of ID-color pairs and changes the colors of the specific locatio
 3. _Argument ids must be an array._
 4. _Index %i contains an invalid id._
 5. _Please provide a valid color at index %i._
+
+#### Tests
+
+- [x] perform the same tests as highlight
+- [x] test functionality with id of 0
 
 ---
 
@@ -555,9 +567,9 @@ Takes in a color and sets the color of the borders of the specified map.
 
 #### Tests
 
-- [ ] fill with correct rgb color
-- [ ] fill with correct rgba color
-- [ ] fill with incorrect versions of the above
+- [x] fill with correct rgb color
+- [x] fill with correct rgba color
+- [x] fill with incorrect input
 
 ---
 
@@ -580,9 +592,9 @@ Takes in a color and sets the color of the background of the specified map.
 
 #### Tests
 
-- [ ] fill with correct rgb color
-- [ ] fill with correct rgba color
-- [ ] fill with incorrect versions of the above
+- [x] fill with correct rgb color
+- [x] fill with correct rgba color
+- [x] fill with incorrect input
 
 ---
 
@@ -607,12 +619,12 @@ Takes in a positive number and sets the opacity of the specified map. This does 
 
 #### Tests
 
-- [ ] fill-opacity 0
-- [ ] fill-opacity -1
-- [ ] fill-opacity '0.5'
-- [ ] fill-opacity 50
-- [ ] fill-opacity 1
-- [ ] fill-opacity 1000
+- [x] fill-opacity 0
+- [x] fill-opacity -1
+- [x] fill-opacity '0.5'
+- [x] fill-opacity 50
+- [x] fill-opacity 1
+- [x] fill-opacity 1000
 
 ---
 
@@ -629,6 +641,14 @@ Takes in a list of functions that output graph features, such as points or lines
 1. _Argument Map invalid._
 2. _Index %i contains an invalid feature._
 3. _Argument features must be an array._
+
+#### Tests
+
+- [x] Test with single valid feature
+- [ ] Test with multiple valid features
+- [x] Test with single invalid feature
+- [ ] Test with multiple invalid features
+- [ ] Test with some valid and some invalid features
 
 ---
 
@@ -651,17 +671,17 @@ Takes in a latitude and a longitude, and generates a point object to be used by 
 
 #### Tests
 
-- [ ] Test range of latitudes
-- [ ] point 0 0
-- [ ] point 60 0
-- [ ] point -60 0
-- [ ] point 150 0
-- [ ] point -150 0
-- [ ] Test range of longitudes
-- [ ] point 0 100
-- [ ] point 0 200
-- [ ] point 0 -100
-- [ ] point 0 -200
+- [x] Test range of latitudes
+- [x] point 0 0
+- [x] point 60 0
+- [x] point -60 0
+- [x] point 150 0
+- [x] point -150 0
+- [x] Test range of longitudes
+- [x] point 0 100
+- [x] point 0 200
+- [x] point 0 -100
+- [x] point 0 -200
 
 ---
 
@@ -681,6 +701,10 @@ Takes in a list of points, and generates a path object to be used by the 'featur
 
 1. _Argument is not a valid array._
 2. _Index %i contains an invalid point._
+
+#### Tests
+
+- [x] combine point tests
 
 ---
 
@@ -705,9 +729,9 @@ Takes in a color and a point or path and sets the object's color.
 
 #### Tests
 
-- [ ] correct rgb color
+- [x] correct rgb color
 - [ ] correct rgba color
-- [ ] incorrect versions of the above
+- [x] incorrect input
 
 ---
 
@@ -732,10 +756,10 @@ Takes in a positive number and a point or path and alters the point's size or pa
 
 #### Tests
 
-- [ ] Test range of sizes
-- [ ] scale 0
-- [ ] scale 50
-- [ ] scale -50
+- [x] Test range of sizes
+- [x] size 0
+- [x] size 50
+- [x] size -50
 
 ---
 
@@ -754,5 +778,11 @@ Takes in a string and a point and adds a label under the point.
 #### Errors
 
 1. _Argument is not a point._
+
+#### Tests
+
+- [x] Test with valid string label
+- [x] Test with non-string label
+- [x] Test with empty string
 
 ---
