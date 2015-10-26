@@ -779,6 +779,7 @@ Takes in a string and a point and adds a label under the point.
 #### Errors
 
 1. _Argument is not a point._
+2. _Argument is not a valid string or number._
 
 #### Tests
 
