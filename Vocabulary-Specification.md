@@ -323,7 +323,7 @@ Takes in an arbitrary string and a string designating position ('top left', 'bot
 
 #### Test
 
-- [ ] Test all positions
+- [x] Test all positions
 - [x] Test non-string
 - [x] Test empty string
 
@@ -645,10 +645,10 @@ Takes in a list of functions that output graph features, such as points or lines
 #### Tests
 
 - [x] Test with single valid feature
-- [ ] Test with multiple valid features
+- [x] Test with multiple valid features
 - [x] Test with single invalid feature
-- [ ] Test with multiple invalid features
-- [ ] Test with some valid and some invalid features
+- [x] Test with multiple invalid features
+- [x] Test with some valid and some invalid features
 
 ---
 
@@ -730,7 +730,7 @@ Takes in a color and a point or path and sets the object's color.
 #### Tests
 
 - [x] correct rgb color
-- [ ] correct rgba color
+- [x] correct rgba color
 - [x] incorrect input
 
 ---
