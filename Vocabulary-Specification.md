@@ -320,6 +320,7 @@ Takes in an arbitrary string and a string designating position ('top left', 'bot
 
 1. _Argument Map invalid._
 2. _Argument position is not a valid string._
+3. _Argument title cannot be an object._
 
 #### Test
 
